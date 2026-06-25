@@ -1,0 +1,8 @@
+{
+  "name": "Enrollment Funnel Optimizer",
+  "description": "An interactive conversion rate optimization (CRO) audit, layout redesign simulator, and enrollment funnel calculator for Antwerp Management School.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
